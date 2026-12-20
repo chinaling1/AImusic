@@ -4,7 +4,7 @@
 [![React](https://img.shields.io/badge/React-19-61DAFB)](https://react.dev/)
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.104+-009688)](https://fastapi.tiangolo.com/)
-[![License](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](./LICENSE)
 
 > 面向专业音乐人的古风 AI 创作工具：提示词工程 → 歌词生成 → 格式校验 → 提示词包导出，三步产出可直接喂给商用 AI 音乐平台的结构化输入。
 
@@ -165,7 +165,7 @@ npm run build         # 前端构建 + 后端 PyInstaller 打包 + electron-buil
 
 ## License
 
-[MIT](./LICENSE)
+[MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)
 
 ---
 
